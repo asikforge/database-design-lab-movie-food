@@ -8,8 +8,8 @@ This repository documents my hands-on learning journey in database design and Po
 
 | Project | Description | Level | Status |
 |---|---|---|---|
-| [01 — Movie Ticket Booking](https://github.com/asikforge/database-design-lab/tree/main/01-movie-ticket-booking) | Users, movies, screenings, seats, and reservations | Beginner | Initial Design |
-| [02 — Food Delivery System](https://github.com/asikforge/database-design-lab/tree/main/02-food-delivery-system) | Users, restaurants, carts, orders, and payments | Intermediate | Initial Design |
+| [01 — Movie Ticket Booking](https://github.com/asikforge/database-design-lab-movie-food/tree/main/dbdesign_bundle/01-movie-ticket-booking) | Users, movies, screenings, seats, and reservations | Beginner | Initial Design |
+| [02 — Food Delivery System](https://github.com/asikforge/database-design-lab-movie-food/tree/main/dbdesign_bundle/02-food-delivery-system) | Users, restaurants, carts, orders, and payments | Intermediate | Initial Design |
 
 ## Project Structure
 
